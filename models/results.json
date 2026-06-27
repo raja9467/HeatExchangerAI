@@ -1,0 +1,72 @@
+{
+  "Linear Regression": {
+    "R2": 0.99998,
+    "RMSE": 1.81e-06,
+    "MAE": 1.56e-06,
+    "MSE": 0.0,
+    "CV_R2_Mean": 0.999979,
+    "CV_R2_Std": 0.0,
+    "Train_Time_s": 0.0317,
+    "Pred_Time_ms": 0.7451
+  },
+  "Decision Tree": {
+    "R2": 0.99996,
+    "RMSE": 2.56e-06,
+    "MAE": 2.09e-06,
+    "MSE": 0.0,
+    "CV_R2_Mean": 0.999958,
+    "CV_R2_Std": 2e-06,
+    "Train_Time_s": 0.4483,
+    "Pred_Time_ms": 8.1771
+  },
+  "Random Forest": {
+    "R2": 0.999975,
+    "RMSE": 2.01e-06,
+    "MAE": 1.71e-06,
+    "MSE": 0.0,
+    "CV_R2_Mean": 0.999975,
+    "CV_R2_Std": 1e-06,
+    "Train_Time_s": 23.4923,
+    "Pred_Time_ms": 537.55
+  },
+  "Gradient Boosting": {
+    "R2": 0.999977,
+    "RMSE": 1.94e-06,
+    "MAE": 1.64e-06,
+    "MSE": 0.0,
+    "CV_R2_Mean": 0.999975,
+    "CV_R2_Std": 1e-06,
+    "Train_Time_s": 46.3527,
+    "Pred_Time_ms": 18.143
+  },
+  "XGBoost": {
+    "R2": 0.997603,
+    "RMSE": 1.982e-05,
+    "MAE": 1.244e-05,
+    "MSE": 4e-10,
+    "CV_R2_Mean": 0.997039,
+    "CV_R2_Std": 7.9e-05,
+    "Train_Time_s": 0.4672,
+    "Pred_Time_ms": 4.4389
+  },
+  "SVR": {
+    "R2": -0.000306,
+    "RMSE": 0.00040495,
+    "MAE": 0.00034982,
+    "MSE": 1.64e-07,
+    "CV_R2_Mean": -0.001376,
+    "CV_R2_Std": 0.00247,
+    "Train_Time_s": 0.0053,
+    "Pred_Time_ms": 0.6018
+  },
+  "Extra Trees": {
+    "R2": 0.999976,
+    "RMSE": 1.99e-06,
+    "MAE": 1.68e-06,
+    "MSE": 0.0,
+    "CV_R2_Mean": 0.999974,
+    "CV_R2_Std": 1e-06,
+    "Train_Time_s": 3.0988,
+    "Pred_Time_ms": 85.8008
+  }
+}

@@ -1,0 +1,3 @@
+@echo off
+echo Starting AI-HeatX Predictive Maintenance System...
+py -m streamlit run app.py
